@@ -1,48 +1,153 @@
-# Ex.No.-1.1-Design and Draft the given 2D Sketches in modelling software.
+
+# Ex.No.-1.1 - Design and Draft the Given 2D Sketch in Modelling Software
 
 ## AIM
 
-To sketch the given drawing with dimensions using fusion 360 tool.
+To sketch the given drawing with dimensions using Fusion 360 tool.
 
 ## REQUIREMENTS
 
-  1. Autodesk fusion 360
-  2. Windows 10
-  3. 16 GB of RAM (integrated graphics recommend 2 GB or more)
-  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-  
+1. Autodesk Fusion 360
+2. Windows 10
+3. 16 GB of RAM (Integrated graphics recommend 2 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
+
 ## PROCEDURE
 
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+### Step 1: Setting Up the Front View
 
-![image](https://user-images.githubusercontent.com/113594316/198206497-ca83d495-119b-45cd-b43d-8ca3ea7e9544.png)
+1. Open the CAD application and create a new design.
+2. Choose the Front Plane as the sketching surface.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198206562-68463016-3f32-4a87-aa5b-7a17dd023b31.png)
+3. Select the Create Sketch command to begin the 2D drawing.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+### Step 2: Drawing the Central Profile
 
-![image](https://user-images.githubusercontent.com/113594316/198206621-6348e8a3-4bbd-4a1f-96d3-db16fbf933d9.png)
+1. Use the Circle command to draw a central circle with a diameter of Ø40 mm.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198206639-31c4bdb5-b13e-4106-bcf5-125c294aa03e.png)
+2. Create a smaller circle with a radius of R6 mm at the same centre.
 
-7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard.
+![image alt]()
 
-![image](https://user-images.githubusercontent.com/113594316/198206697-2e3ead2b-7d1e-436e-bc36-aa2e73c1e78e.png)
+3. Select the Circular Pattern option from the sketch tools.
 
-![image](https://user-images.githubusercontent.com/113594316/198206721-8ad45462-2675-4be2-964f-621c8fc4490e.png)
+![image alt]()
 
+4. Set the pattern quantity to 6 and distribute the circles uniformly around the centre.
+5. Apply the Trim tool to remove unwanted sections and obtain the required six-part central design.
 
-## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+![image alt]()
+
+### Step 3: Constructing the Upper Circular Profiles
+
+1. Draw two concentric circles along the upper portion of the vertical centreline.
+2. Assign a diameter of Ø20 mm to the inner circle.
+
+![image alt]()
+
+3. Set the outer circle diameter to Ø32 mm.
+
+### Step 4: Constructing the Lower Circular Profiles
+
+1. Create two concentric circles below the central reference point.
+2. Specify the outer circle diameter as Ø20 mm.
+
+![image alt]()
+
+3. Set the inner circle diameter to Ø10 mm.
+
+### Step 5: Drawing the Side Circular Profiles
+
+1. Create a pair of concentric circles on the left side of the centre.
+2. Set the inner circle radius to R7 mm and the outer circle radius to R10 mm.
+
+![image alt]()
+
+3. Repeat the same steps to construct the circular profiles on the right side.
+4. Adjust their positions according to the given drawing dimensions.
+
+### Step 6: Adding the Main Reference Circles
+
+1. Draw a central reference circle with a diameter of Ø66 mm.
+2. Create an additional larger circle with a radius of R64 mm.
+3. Keep both circles aligned with the main centre point.
+
+### Step 7: Forming the Upper Connecting Curves
+
+1. Use the R64 mm reference circle to construct the upper curved boundary.
+2. Apply the Tangent constraint between the upper circular profile and the connecting curve.
+
+![image alt]()
+
+3. Check that the curves meet smoothly without sharp intersections.
+4. Trim the unnecessary portions to obtain the required shape.
+
+![image alt]()
+
+### Step 8: Developing the Left Connecting Boundary
+
+1. Create a connecting arc with a radius of R20 mm.
+2. Apply tangent constraints between the central outer circle and the left-side circular profile.
+3. Adjust the arc to achieve a smooth connection.
+4. Remove the unwanted geometry using the Trim command.
+
+![image alt]()
+
+### Step 9: Creating the Bottom Connecting Boundary
+
+1. Draw another R20 mm arc to connect the left-side profile with the lower circular profile.
+2. Apply suitable tangent constraints to maintain a continuous curved boundary.
+3. Trim the extra portions and retain the required outline.
+
+![image alt]()
+
+### Step 10: Mirroring the Right-Side Geometry
+
+1. Select the completed connecting geometry on the left side.
+2. Open the Mirror tool from the Modify menu.
+
+![image alt]()
+
+3. Choose the vertical centreline as the reflection axis.
+4. Apply the Mirror operation to generate the corresponding right-side geometry.
+5. Remove any unnecessary overlapping lines using Trim.
+6. Verify that the left and right portions are symmetrical.
+
+### Step 11: Finalising the 2D Sketch
+
+1. Inspect the complete sketch, including all circles, arcs and connecting lines.
+2. Delete unwanted and overlapping geometry.
+3. Make sure all required profiles are properly joined.
+4. Click Finish Sketch to complete the 2D design.
+
+![image alt]()
+
+### Step 12: Generating the 3D Model
+
+1. Select the required closed sketch profile.
+2. Choose the Extrude feature from the Create menu.
+
+![image alt]()
+
+3. Specify the required thickness for the model.
+4. Confirm the settings to produce the 3D solid component.
+
+### Step 13: Preparing the Engineering Drawing
+
+1. Open the Drawing workspace using the completed model.
+
+![image alt]()
 
 ## OUTPUT
 
+![image alt]()
+
+![image alt]()
 
 ## RESULT
-Thus the given sketch is drawn and drafted using fusion 360 tool.
+
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
